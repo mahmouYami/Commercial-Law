@@ -35,7 +35,12 @@ body {
     background-size: cover; background-position: center;
     z-index: -3;
 }
-
+@media (min-width: 768px) {
+    .main-bg {
+        background-image: url('IMG_3006.jpeg');
+        background-position: center;
+    }
+}
 .bg-overlay {
     position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
     background: rgba(8, 10, 15, 0); 
